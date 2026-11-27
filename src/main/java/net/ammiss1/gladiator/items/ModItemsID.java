@@ -11,4 +11,5 @@ public class ModItemsID {
     }
 
     public static final ResourceKey<Item> WARRIOR_HELMET = create("warrior_helmet");
+    public static final ResourceKey<Item> WARRIOR_CHESTPLATE = create("warrior_chestplate");
 }

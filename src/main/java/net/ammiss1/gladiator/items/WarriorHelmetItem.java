@@ -21,7 +21,6 @@ public class WarriorHelmetItem extends Item implements GeoItem {
     }
 
     @Override
-    @SuppressWarnings("rawtypes")
     public void createGeoRenderer(Consumer consumer) {
         consumer.accept(this.geoRenderProvider.getValue());
     }
