@@ -16,10 +16,14 @@ public class GladiatorTagsProvider extends FabricTagsProvider.ItemTagsProvider {
         super (output, registriesFuture);
 
         builder(WarriorMaterial.REPAIRS_WARRIOR_ARMOR)
-                .add(ItemIds.IRON_INGOT, ItemIds.GOLD_INGOT);
+                .add(ItemIds.IRON_INGOT);
         builder(ItemTags.HEAD_ARMOR)
                 .add(ModItemsID.WARRIOR_HELMET);
+        builder(ItemTags.CHEST_ARMOR)
+                .add(ModItemsID.WARRIOR_CHESTPLATE);
         }
+
+
 
 
     @Override

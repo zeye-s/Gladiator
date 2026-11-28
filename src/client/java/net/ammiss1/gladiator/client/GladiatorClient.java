@@ -4,6 +4,7 @@ import com.geckolib.animatable.client.GeoRenderProvider;
 import com.geckolib.renderer.GeoArmorRenderer;
 import com.google.common.base.Suppliers;
 import net.ammiss1.gladiator.items.ModItems;
+import net.ammiss1.gladiator.items.WarriorChestplateItem;
 import net.ammiss1.gladiator.items.WarriorHelmetItem;
 import net.fabricmc.api.ClientModInitializer;
 import net.minecraft.client.renderer.entity.state.HumanoidRenderState;
@@ -20,13 +21,11 @@ public class GladiatorClient implements ClientModInitializer {
 		// This entrypoint is suitable for setting up client-specific logic, such as rendering.
 		ModItems.WARRIOR_HELMET.geoRenderProvider.setValue(
 				new GeoRenderProvider() {
-
 					private final Supplier<GeoArmorRenderer<WarriorHelmetItem, HumanoidRenderState>> renderer =
 							Suppliers.memoize(() ->
 									new GeoArmorRenderer<>(
 											ModItems.WARRIOR_HELMET
 									));
-
 					@Override
 					public @Nullable GeoArmorRenderer<?, ?> getGeoArmorRenderer(
 							ItemStack itemStack,
@@ -36,5 +35,21 @@ public class GladiatorClient implements ClientModInitializer {
 					}
 				}
 		);
+
+		ModItems.WARRIOR_CHESTPLATE.geoRenderProvider.setValue(
+				new GeoRenderProvider() {
+					private final Supplier<GeoArmorRenderer<WarriorChestplateItem, HumanoidRenderState>> renderer =
+							Suppliers.memoize(WarriorChestplateRenderer::new);
+					@Override
+					public @Nullable GeoArmorRenderer<?, ?> getGeoArmorRenderer(
+							ItemStack itemStack,
+							EquipmentSlot equipmentSlot) {
+
+						return this.renderer.get();
+					}
+				}
+		);
+
+
 	}
 }

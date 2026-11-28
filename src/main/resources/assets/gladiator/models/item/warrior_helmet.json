@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:item/generated",
   "textures": {
-    "layer0": "gladiator:item/warrior_helmet_flat"
+    "layer0": "gladiator:item/warrior_helmet"
   }
 }
