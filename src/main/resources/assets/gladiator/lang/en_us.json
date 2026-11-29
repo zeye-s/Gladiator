@@ -1,4 +1,8 @@
 {
   "item.gladiator.warrior_helmet": "Warrior's Helmet",
-  "item.gladiator.warrior_chestplate": "Warrior's Chestplate"
+  "item.gladiator.warrior_chestplate": "Warrior's Chestplate",
+  "item.gladiator.champion_helmet": "Champion's Helmet",
+  "item.gladiator.champion_chestplate": "Champion's Chestplate",
+  "item.gladiator.champion_legging": "Champion's Leggings",
+  "item.gladiator.champion_boots": "Champion's Boots"
 }
