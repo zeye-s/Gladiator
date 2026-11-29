@@ -3,7 +3,6 @@ package net.ammiss1.gladiator.items;
 import net.ammiss1.gladiator.Gladiator;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.resources.ResourceKey;
-import net.minecraft.server.packs.resources.Resource;
 import net.minecraft.world.item.Item;
 
 
