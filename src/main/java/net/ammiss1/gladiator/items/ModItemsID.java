@@ -19,4 +19,6 @@ public class ModItemsID {
     public static final ResourceKey<Item> CHAMPION_CHESTPLATE = create("champion_chestplate");
     public static final ResourceKey<Item> CHAMPION_LEGGING = create("champion_legging");
     public static final ResourceKey<Item> CHAMPION_BOOTS = create("champion_boots");
+
+    public static final ResourceKey<Item> CHAMPION_SHIELD = create("champion_shield");
 }
