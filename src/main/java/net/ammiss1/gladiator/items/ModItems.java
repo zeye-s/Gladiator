@@ -19,14 +19,13 @@ public class ModItems {
         return item;
     }
 
-
+    //warrior
     public static final WarriorHelmetItem WARRIOR_HELMET = register(
             ModItemsID.WARRIOR_HELMET,
             WarriorHelmetItem::new,
             new Item.Properties().humanoidArmor(WarriorMaterial.INSTANCE, ArmorType.HELMET)
                     .durability(ArmorType.HELMET.getDurability(WarriorMaterial.BASE_DURABILITY)
     ));
-
     public static final WarriorChestplateItem WARRIOR_CHESTPLATE = register(
             ModItemsID.WARRIOR_CHESTPLATE,
             WarriorChestplateItem::new,
@@ -34,10 +33,49 @@ public class ModItems {
                     .durability((ArmorType.CHESTPLATE.getDurability((WarriorMaterial.BASE_DURABILITY * 2))))
     );
 
+    //champion
+    public static final ChampionArmorItem CHAMPION_HELMET = register(
+            ModItemsID.CHAMPION_HELMET,
+            ChampionArmorItem::new,
+            new Item.Properties().humanoidArmor(ChampionMaterial.INSTANCE, ArmorType.HELMET)
+                    .durability((ArmorType.HELMET.getDurability((ChampionMaterial.BASE_DURABILITY))))
+    );
+    public static final ChampionArmorItem CHAMPION_CHESTPLATE = register(
+            ModItemsID.CHAMPION_CHESTPLATE,
+            ChampionArmorItem::new,
+            new Item.Properties().humanoidArmor(ChampionMaterial.INSTANCE, ArmorType.CHESTPLATE)
+                    .durability((ArmorType.CHESTPLATE.getDurability((ChampionMaterial.BASE_DURABILITY * 2))))
+    );
+    public static final ChampionArmorItem CHAMPION_LEGGING = register(
+            ModItemsID.CHAMPION_LEGGING,
+            ChampionArmorItem::new,
+            new Item.Properties().humanoidArmor(ChampionMaterial.INSTANCE, ArmorType.LEGGINGS)
+                    .durability((ArmorType.LEGGINGS.getDurability((int)(ChampionMaterial.BASE_DURABILITY * 1.6))))
+    );
+    public static final ChampionArmorItem CHAMPION_BOOTS = register(
+            ModItemsID.CHAMPION_BOOTS,
+            ChampionArmorItem::new,
+            new Item.Properties().humanoidArmor(ChampionMaterial.INSTANCE, ArmorType.BOOTS)
+                    .durability((ArmorType.BOOTS.getDurability((ChampionMaterial.BASE_DURABILITY))))
+    );
+
+
     public static void Initialize(){
+        //warrior
         CreativeModeTabEvents.modifyOutputEvent(CreativeModeTabs.COMBAT)
                 .register((creativeTab) -> creativeTab.accept(ModItems.WARRIOR_HELMET));
         CreativeModeTabEvents.modifyOutputEvent(CreativeModeTabs.COMBAT)
                 .register((creativeTab)-> creativeTab.accept(ModItems.WARRIOR_CHESTPLATE));
+
+
+        //champion
+        CreativeModeTabEvents.modifyOutputEvent(CreativeModeTabs.COMBAT)
+                .register((creativeTab)-> creativeTab.accept(ModItems.CHAMPION_HELMET));
+        CreativeModeTabEvents.modifyOutputEvent(CreativeModeTabs.COMBAT)
+                .register((creativeTab)-> creativeTab.accept(ModItems.CHAMPION_CHESTPLATE));
+        CreativeModeTabEvents.modifyOutputEvent(CreativeModeTabs.COMBAT)
+                .register((creativeTab)-> creativeTab.accept(ModItems.CHAMPION_LEGGING));
+        CreativeModeTabEvents.modifyOutputEvent(CreativeModeTabs.COMBAT)
+                .register((creativeTab)-> creativeTab.accept(ModItems.CHAMPION_BOOTS));
     }
 }

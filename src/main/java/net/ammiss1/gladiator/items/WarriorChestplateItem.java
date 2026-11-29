@@ -6,8 +6,6 @@ import com.geckolib.animatable.manager.AnimatableManager;
 import com.geckolib.util.GeckoLibUtil;
 import com.llamalad7.mixinextras.lib.apache.commons.mutable.MutableObject;
 import net.minecraft.world.item.Item;
-
-import java.util.Properties;
 import java.util.function.Consumer;
 
 public class WarriorChestplateItem extends Item implements GeoItem {

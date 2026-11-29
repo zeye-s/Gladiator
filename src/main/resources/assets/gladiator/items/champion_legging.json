@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "champion_legging"
+    "model": "gladiator:item/champion_legging"
   }
 }
