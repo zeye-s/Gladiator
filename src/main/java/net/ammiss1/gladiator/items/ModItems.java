@@ -1,6 +1,8 @@
 package net.ammiss1.gladiator.items;
 
+import net.ammiss1.gladiator.Gladiator;
 import net.fabricmc.fabric.api.creativetab.v1.CreativeModeTabEvents;
+import net.minecraft.client.model.geom.ModelLayerLocation;
 import net.minecraft.core.Registry;
 import net.minecraft.core.component.DataComponents;
 import net.minecraft.core.registries.BuiltInRegistries;
@@ -70,7 +72,7 @@ public class ModItems {
 
 
     //tools
-    public static  final Item CHAMPION_SHIELD = register(
+    public static final Item CHAMPION_SHIELD = register(
             ModItemsID.CHAMPION_SHIELD,
             ShieldItem::new,
             new Item.Properties().durability(436)
@@ -84,6 +86,7 @@ public class ModItems {
                             Optional.of(SoundEvents.SHIELD_BLOCK), Optional.of(SoundEvents.SHIELD_BREAK)))
                     .component(DataComponents.BREAK_SOUND, SoundEvents.SHIELD_BREAK)
     );
+
 
     public static void Initialize(){
         //warrior
